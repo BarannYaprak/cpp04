@@ -1,0 +1,19 @@
+*.o
+*.out
+*.a
+*.so
+*.dylib
+*.dSYM/
+
+# Çalıştırılabilir (executable) proje dosyaları
+poly
+a.out
+
+# Editör ve IDE klasörleri
+.vscode/
+.idea/
+
+# macOS ve Linux sistem/çöp dosyaları
+.DS_Store
+*.swp
+*~
