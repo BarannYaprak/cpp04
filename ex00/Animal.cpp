@@ -6,7 +6,7 @@
 /*   By: byaprak <byaprak@student.42istanbul.com    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/30 19:08:03 by byaprak           #+#    #+#             */
-/*   Updated: 2026/11/30 20:16:06 by byaprak          ###   ########.fr       */
+/*   Updated: 2026/12/01 00:05:09 by byaprak          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -38,7 +38,12 @@ Animal::~Animal()
 	std::cout << "Animal destcructor called" << std::endl;
 }
 
-void Animal::makeSound()
+void Animal::makeSound() const
 {
 	std::cout << "Animal Animal Animal" << std::endl;
+}
+
+std::string Animal::getType() const
+{
+	return (this->_type);
 }

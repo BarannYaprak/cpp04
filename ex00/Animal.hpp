@@ -6,7 +6,7 @@
 /*   By: byaprak <byaprak@student.42istanbul.com    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/30 19:34:19 by byaprak           #+#    #+#             */
-/*   Updated: 2026/11/30 20:15:37 by byaprak          ###   ########.fr       */
+/*   Updated: 2026/12/01 00:05:22 by byaprak          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -23,7 +23,8 @@ class Animal
 		Animal(const Animal& copy);
 		Animal& operator=(const Animal& obj);
 		virtual ~Animal();
-		void virtual makeSound();
+		void virtual makeSound() const;
+		std::string getType() const;
 };
 
 #endif
