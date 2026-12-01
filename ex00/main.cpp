@@ -6,7 +6,7 @@
 /*   By: byaprak <byaprak@student.42istanbul.com    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/30 23:42:53 by byaprak           #+#    #+#             */
-/*   Updated: 2026/12/01 01:13:30 by byaprak          ###   ########.fr       */
+/*   Updated: 2026/12/01 01:25:41 by byaprak          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -27,7 +27,7 @@ int main()
 	std::cout << dog->getType() << " " << std::endl;
 	std::cout << cat->getType() << " " << std::endl;
 	std::cout << wcat->getType() << " " << std::endl;
-	cat->makeSound(); //will output the cat sound!
+	cat->makeSound();
 	dog->makeSound();
 	meta->makeSound();
 	wmeta->makeSound();
