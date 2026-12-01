@@ -1,8 +1,8 @@
 NAME = poly
 CXX = c++
 CXXFLAGS = -Wall -Werror -Wextra -std=c++98
-SRC = Animal.cpp  Cat.cpp  Dog.cpp
-OBJ = Animal.o  Cat.o  Dog.o
+SRC = Animal.cpp Cat.cpp Dog.cpp WrongAnimal.cpp WrongCat.cpp main.cpp
+OBJ = Animal.o  Cat.o  Dog.o WrongAnimal.o WrongCat.o main.o
 
 all:$(NAME)
 
