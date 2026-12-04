@@ -6,7 +6,7 @@
 /*   By: byaprak <byaprak@student.42istanbul.com    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/01 00:43:37 by byaprak           #+#    #+#             */
-/*   Updated: 2026/12/01 00:52:02 by byaprak          ###   ########.fr       */
+/*   Updated: 2026/12/03 23:19:56 by byaprak          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -16,7 +16,7 @@
 
 class WrongCat:public WrongAnimal
 {
-	public:
+	private:
 
 	public:
 		WrongCat();

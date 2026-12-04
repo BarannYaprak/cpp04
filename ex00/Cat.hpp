@@ -6,7 +6,7 @@
 /*   By: byaprak <byaprak@student.42istanbul.com    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/30 20:16:15 by byaprak           #+#    #+#             */
-/*   Updated: 2026/12/01 00:06:04 by byaprak          ###   ########.fr       */
+/*   Updated: 2026/12/03 23:19:33 by byaprak          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -16,7 +16,7 @@
 
 class Cat:public Animal
 {
-	public:
+	private:
 
 	public:
 		Cat();
